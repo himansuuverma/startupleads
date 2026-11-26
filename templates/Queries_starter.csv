@@ -1,0 +1,14 @@
+enabled,type,query_or_url,last_run_at,notes
+TRUE,YC_OSS_API,https://yc-oss.github.io/api/companies/hiring.json,,Free public YC hiring startups JSON (0 Serper credits)
+TRUE,HN_SHOW_API,https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=30,,Free Hacker News Show HN launches (0 Serper credits)
+TRUE,SERP_QUERY,"site:ycombinator.com/companies (""Backend"" OR ""Infrastructure"" OR ""Distributed"" OR ""AI"") (""2025"" OR ""2026"")",,Recent YC backend & AI startups
+TRUE,SERP_QUERY,"site:wellfound.com/company (""Seed"" OR ""Pre-Seed"") (""Backend Engineer"" OR ""Founding Engineer"")",,Early-stage Wellfound startups hiring backend
+TRUE,SERP_QUERY,"site:jobs.ashbyhq.com (""Founding Engineer"" OR ""Backend Engineer"") (""Seed"" OR ""early stage"" OR ""remote"")",,Ashby ATS early-stage engineering openings
+TRUE,SERP_QUERY,"site:workatastartup.com/companies (""Backend"" OR ""Distributed"" OR ""Full Stack"") ""Remote""",,YC Work at a Startup remote engineering roles
+TRUE,SERP_QUERY,"site:jobs.lever.co (""Founding Engineer"" OR ""Backend Engineer"") (""Seed"" OR ""Series A"") ""Remote""",,Lever ATS seed/Series A remote backend roles
+TRUE,SERP_QUERY,"site:boards.greenhouse.io (""Founding Engineer"" OR ""Backend Engineer"") (""Seed"" OR ""Series A"") ""Remote""",,Greenhouse ATS seed/Series A remote backend roles
+TRUE,SERP_QUERY,"site:x.com (""we're hiring"" OR ""hiring a founding"") (""backend"" OR ""distributed systems"" OR ""infra"" OR ""AI engineer"")",,Direct founder hiring posts on X
+TRUE,SERP_QUERY,"site:linkedin.com/posts (""hiring a founding engineer"" OR ""hiring our first backend"") (""seed"" OR ""pre-seed"" OR ""remote"")",,Direct founder hiring posts on LinkedIn
+TRUE,SERP_QUERY,"""raised"" (""pre-seed"" OR ""seed round"") (""AI"" OR ""developer tools"" OR ""infrastructure"") ""2026"" -site:linkedin.com",,Fresh 2026 pre-seed/seed funding signals
+TRUE,SERP_QUERY,"site:producthunt.com/products (""AI"" OR ""Developer Tools"" OR ""Cloud"" OR ""API"") ""2026""",,Newly launched 2026 devtool/AI products
+TRUE,SERP_QUERY,"site:jobs.ashbyhq.com (""Founding Backend"" OR ""Systems Engineer"" OR ""Infrastructure Engineer"")",,High-signal Ashby founding backend boards

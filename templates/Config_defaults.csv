@@ -1,0 +1,17 @@
+key,value,description
+BATCH_SIZE,3,Startups enriched per scheduled run (use 2 for ~104-day Serper runway)
+MIN_QUEUE_THRESHOLD,5,Auto-trigger Discovery when Queue drops below this count
+DISCOVERY_COOLDOWN_HOURS,24,Minimum hours between automatic Discovery runs
+LAST_DISCOVERY_AT,,ISO timestamp of last Discovery run (auto-managed)
+DISCOVERY_QUERY_INDEX,0,Pointer to rotate through Queries tab (auto-managed)
+MAX_RUNTIME_SECONDS,270,Soft stop guard (Apps Script hard limit is 360s)
+SEND_TELEGRAM,TRUE,Send HTML header + tap-to-copy cards to Telegram
+ENABLE_EMAIL_VERIFY,FALSE,Set TRUE only if QEV_API_KEY is configured
+ENABLE_JINA_SCRAPE,TRUE,Use keyless Jina Reader r.jina.ai for homepage Markdown
+GEMINI_MODEL,gemini-3.5-flash-lite,Free-tier Gemini model ID
+ENABLE_OUTREACH_COPY,TRUE,Generate personalized LinkedIn/DM/Email copy via Gemini
+EMAIL_MODE,DRAFT,OFF | DRAFT | AUTO_SEND
+MAX_EMAILS_PER_STARTUP,6,Max contacts to email per startup
+MAX_EMAILS_PER_DAY,20,Hard daily cap across all scheduled runs
+EMAILS_SENT_TODAY,0,Auto-resetting daily email counter
+EMAILS_SENT_DATE,,Date string (yyyy-MM-dd) for counter reset

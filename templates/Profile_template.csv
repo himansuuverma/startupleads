@@ -1,0 +1,14 @@
+field,value,guidance
+full_name,,Your full name (<= 40 chars)
+headline_pitch,,1-line builder pitch for early-stage founders (80-140 chars)
+experience_summary,,Years of experience + scale signal + ownership scope (150-250 chars)
+core_tech_stack,,Comma-separated languages + cloud + infra + AI tools (80-160 chars)
+proof_point_1,,Quantified distributed systems / backend scale win (120-200 chars)
+proof_point_2,,Quantified velocity / reliability / CI-CD / IaC win (120-200 chars)
+proof_point_3,,Quantified AI/LLM tooling or 0-to-1 engineering win (120-200 chars)
+target_roles,,Target roles comma-separated (60-120 chars)
+work_preferences,,Remote/timezone overlap + availability + startup stage (80-150 chars)
+github_or_portfolio_url,,https://github.com/yourhandle
+linkedin_url,,https://linkedin.com/in/yourhandle
+resume_link,,Optional view-only Google Drive resume link
+tone_instructions,Concise builder-to-builder tone. Zero buzzwords or flattery. Lead with concrete engineering metrics and end with a low-friction 15-min chat ask.,Style rules for Gemini
