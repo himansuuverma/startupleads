@@ -1,0 +1,19 @@
+# Secrets & local credentials
+.env
+.env.*
+.clasprc.json
+.clasp.json
+*secret*
+*credentials*.json
+
+# Personal resume PDFs & real lead exports (keep out of Git)
+*.pdf
+*.xlsx
+data/
+exports/
+real_*.csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
